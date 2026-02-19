@@ -1,0 +1,5 @@
+.env
+cloudflared.log
+*.log
+*.tmp
+.DS_Store

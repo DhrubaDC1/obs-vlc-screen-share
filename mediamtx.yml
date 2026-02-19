@@ -1,0 +1,18 @@
+authMethod: internal
+hlsVariant: mpegts
+hlsAlwaysRemux: yes
+
+authInternalUsers:
+  - user: obs
+    pass: "CHANGE_ME_PUBLISH_PASSWORD"
+    permissions:
+      - action: publish
+        path: screen
+  - user: viewer
+    pass: "CHANGE_ME_VIEW_PASSWORD"
+    permissions:
+      - action: read
+        path: screen
+
+paths:
+  screen: {}
